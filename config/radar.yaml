@@ -1,0 +1,42 @@
+search:
+  sites: ["linkedin"]
+  terms:
+    - "Junior Data Scientist"
+    - "Data Analyst"
+    - "MLOps Engineer"
+    - "AI Engineer"
+  locations:
+    - "India"
+    - "Germany"
+  hours_old: 24
+  results_per_term: 10
+  exclude_title_keywords:
+    - "senior"
+    - "sr."
+    - "sr "
+    - "lead"
+    - "principal"
+    - "staff"
+    - "manager"
+    - "director"
+    - "head"
+
+output:
+  readme_path: "README.md"
+  state_path: "data/state.json"
+  archive_dir: "data/archive"
+  max_readme_entries: 40
+
+normalization:
+  aliases:
+    postgres: "PostgreSQL"
+    postgresql: "PostgreSQL"
+    sklearn: "scikit-learn"
+    scikit learn: "scikit-learn"
+    k8s: "Kubernetes"
+    pytorch: "PyTorch"
+    tensorflow: "TensorFlow"
+    powerbi: "Power BI"
+    power bi: "Power BI"
+    aws: "AWS"
+    gcp: "GCP"

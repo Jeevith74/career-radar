@@ -1,0 +1,54 @@
+name: Daily Career Radar
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: career-radar-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync-radar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install runtime package
+        run: pip install -e .
+
+      - name: Install Ollama and pull model
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          ollama serve &
+          sleep 5
+          ollama pull qwen2.5:3b
+
+      - name: Run Career Radar pipeline
+        env:
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+        run: python -m career_radar.cli
+
+      - name: Commit updated dashboard and state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(radar): update skill stack & project blueprints ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "No new changes to commit."
+          fi
