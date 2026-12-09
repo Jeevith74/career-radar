@@ -32,7 +32,9 @@
     "li-4499057815",
     "li-4499067507",
     "li-4499077180",
+    "li-4499078345",
     "li-4499319235",
+    "li-4499336931",
     "li-4499466014",
     "li-4499836421",
     "li-4499842252",
@@ -46,10 +48,10 @@
     "li-4500238049"
   ],
   "skill_counts": {
-    "Python": 44,
-    "SQL": 44,
-    "Docker": 11,
-    "CI/CD": 8,
+    "Python": 46,
+    "SQL": 46,
+    "Docker": 12,
+    "CI/CD": 9,
     "Data Drift Monitoring": 4,
     "Generative AI": 3,
     "Large Language Models (LLMs)": 3,
@@ -188,7 +190,9 @@
     "Microsoft 365": 1,
     "ERP": 1,
     "DMS": 1,
-    "Engineering and Production Systems": 1
+    "Engineering and Production Systems": 1,
+    "GoogleSQL": 1,
+    "Generative AI (Gemini, AI Studio)": 1
   },
-  "last_updated": "2026-12-09 08:10 UTC"
+  "last_updated": "2026-12-09 17:07 UTC"
 }
