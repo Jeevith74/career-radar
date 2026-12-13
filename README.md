@@ -1,17 +1,127 @@
 # Career Intelligence & Portfolio Radar
-*Last updated: 2026-12-12 18:51 UTC | Unique Skills Tracked: 214*
+*Last updated: 2026-12-13 18:13 UTC | Unique Skills Tracked: 215*
 
 ## Master Skill Stack (Ranked by Market Demand)
 <!-- STACK_START -->
-`Python (108)` `SQL (108)` `Docker (23)` `CI/CD (19)` `AWS (18)` `Azure (18)` `PyTorch (15)` `TensorFlow (14)` `Kubernetes (12)` `Scikit-learn (10)` `Data Drift Monitoring (7)` `FastAPI (7)` `GCP (7)` `LangChain (7)` `Hugging Face (6)` `MLflow (6)` `Large Language Models (LLMs) (5)` `NumPy (5)` `Pandas (5)` `Databricks (4)` `Generative AI (4)` `Generative AI Models (4)` `Kubeflow (4)` `Matplotlib (4)` `Seaborn (4)` `Tableau (4)` `agentic AI (3)` `Automated Schema Validation (3)` `Azure OpenAI (3)` `C++ (3)` `Cloud AI Services (3)` `Cloud Services (3)` `Data Visualization Tools (3)` `Flask (3)` `GitHub Actions (3)` `Google Analytics 4 (GA4) (3)` `Kusto (3)` `Large Language Models (3)` `pgvector (3)` `Pinecone (3)` `Power BI (3)` `prompt engineering (3)` `R (3)` `Snowflake (3)` `AI Agents (2)` `Chatbot Development (2)` `Containers (2)` `Deep Learning (2)` `Deep Learning frameworks (2)` `DeepSpeed (2)` `FAISS (2)` `Flyte (2)` `Google Cloud Platform (2)` `Image Processing (2)` `LangGraph (2)` `LLM (2)` `Neural Network architectures (2)` `Neural Networks (2)` `OpenAI (2)` `OpenAI APIs (2)` `Qdrant (2)` `Spark (2)` `Spring Boot (2)` `Terraform (2)` `Weaviate (2)` `3D object detection (1)` `3D scene understanding (1)` `Access controls (1)` `Agentic (1)` `Agentic AI Frameworks (1)` `AI Quality & Operations (1)` `Ansible (1)` `Anthropic Claude (1)` `Apache Airflow (1)` `Apache Spark (1)` `Application Integration (1)` `AutoGen (1)` `AWS Lambda (1)` `AWS SageMaker (1)` `AWS Step Functions (1)` `Azure Data Factory (1)` `Azure DevOps (1)` `Azure Document Intelligence (1)` `Azure Functions (1)` `Azure ML (1)` `BEV perception (1)` `Chatbots (1)` `Chroma (1)` `ChromaDB (1)` `CI/CD pipelines (1)` `ClickHouse (1)` `Cloud & AI Platforms (1)` `Cloud AI (1)` `Cloud Platforms (Azure/AWS/GCP) (1)` `Cloud Services (e.g., AWS, Google Cloud) (1)` `Cloud Technologies (1)` `Computer Vision (1)` `CrewAI (1)` `CUDA (1)` `Data Analytics Platforms (1)` `Data Extraction (1)` `Data Handling (1)` `Data Integration Platforms (1)` `Data Modeling (1)` `Data Warehousing (1)` `DAX (1)` `DevOps (1)` `DevOps & AI Operations (1)` `DMS (1)` `edge devices (1)` `Embedding-Based Retrieval (1)` `Engineering and Production Systems (1)` `ERP (1)` `ETL (1)` `Experimentation (1)` `Feature Engineering (1)` `Fine-Tuning or Adapting Models Using Techniques Such as LoRA/PEFT or Similar Approaches (1)` `foundation models for multimodal learning (1)` `foundation models for vision (1)` `Frontend Technologies (1)` `Gen AI (1)` `GenAI-Frameworks (1)` `Generative AI (Gemini, AI Studio) (1)` `Generative AI Applications (1)` `Generative AI model integration (1)` `Generative AI Solutions (1)` `Generative AI techniques (1)` `Git (1)` `GitHub (1)` `GitLab CI/CD (1)` `GitOps (1)` `Google Ads (1)` `Google Cloud (1)` `Google Gemini (1)` `GoogleSQL (1)` `GPT-based solutions (1)` `Hadoop (1)` `Huggingface TGI/TEI (1)` `Image processing methodologies (1)` `Java (1)` `JavaScript/TypeScript (1)` `JAX (1)` `Jenkins (1)` `KServe (1)` `Langfuse (1)` `LangSmith (1)` `Large Language Models Fine-Tuning (1)` `large-scale pretraining (1)` `LightGBM (1)` `LLMs (1)` `LoRA/QLoRA (1)` `M365 Copilot (1)` `Machine Learning (1)` `Meta Ads (1)` `Microsoft 365 (1)` `Microsoft Azure (1)` `Milvus (1)` `ML Foundations (1)` `ML Frameworks (PyTorch/TensorFlow) (1)` `ML Model Deployment Workflows (1)` `MLOps (1)` `Model Context Protocol (1)` `Model Development (1)` `Model serving (1)` `Model Validation (1)` `MongoDB (1)` `multi-modal fusion (1)` `multi-object tracking (1)` `multi-sensor fusion (1)` `Multimodal AI (1)` `Natural Language Processing (NLP) (1)` `NLP (1)` `NLP/NLU (1)` `Node.js (1)` `NVIDIA Jetson (1)` `NVIDIA tools (1)` `NVIDIA Triton (1)` `Observability (1)` `occupancy networks (1)` `ONNX (1)` `OpenAI Agents SDK (1)` `OpenAI GPT (1)` `Oracle (1)` `Prompt Engineering and Building End-to-End LLM-Powered Applications (1)` `Pydantic AI (1)` `PySpark (1)` `Pytest (1)` `Qualcomm (1)` `RAG (1)` `RAG & Search (1)` `RAG (Retrieval Augmented Generation) (1)` `RAG Pipelines (1)` `RAG-Architecture (1)` `Redis (1)` `Reinforcement Learning (1)` `REST APIs (1)` `Retrieval-Augmented Generation (RAG) (1)` `self-supervised learning (1)` `Semantic Search (1)` `semantic segmentation (1)` `sensor calibration (1)` `SFT (1)` `Statistics (1)` `TensorRT (1)` `transfer learning (1)` `transformer-based models (1)` `Transformers (1)` `Triton Inference Server (1)` `Vector Database Integrations (1)` `vLLM (1)` `WebSockets (1)` `Weights & Biases (1)` `Weights & Biases (W&B) (1)` `XGBoost (1)`
+`Python (116)` `SQL (116)` `Docker (24)` `CI/CD (20)` `AWS (19)` `Azure (18)` `PyTorch (16)` `TensorFlow (15)` `Kubernetes (12)` `Scikit-learn (10)` `Data Drift Monitoring (7)` `FastAPI (7)` `GCP (7)` `LangChain (7)` `Hugging Face (6)` `MLflow (6)` `Generative AI (5)` `Large Language Models (LLMs) (5)` `NumPy (5)` `Pandas (5)` `agentic AI (4)` `Databricks (4)` `Generative AI Models (4)` `Kubeflow (4)` `Matplotlib (4)` `Seaborn (4)` `Tableau (4)` `AI Agents (3)` `Automated Schema Validation (3)` `Azure OpenAI (3)` `C++ (3)` `Cloud AI Services (3)` `Cloud Services (3)` `Data Visualization Tools (3)` `DevOps (3)` `Flask (3)` `GitHub Actions (3)` `Google Analytics 4 (GA4) (3)` `Kusto (3)` `Large Language Models (3)` `LLM (3)` `pgvector (3)` `Pinecone (3)` `Power BI (3)` `prompt engineering (3)` `R (3)` `Snowflake (3)` `Application Integration (2)` `Chatbot Development (2)` `Cloud Technologies (2)` `Containers (2)` `Deep Learning (2)` `Deep Learning frameworks (2)` `DeepSpeed (2)` `FAISS (2)` `Flyte (2)` `Frontend Technologies (2)` `GenAI-Frameworks (2)` `Google Cloud Platform (2)` `Image Processing (2)` `LangGraph (2)` `MLOps (2)` `Multimodal AI (2)` `Neural Network architectures (2)` `Neural Networks (2)` `OpenAI (2)` `OpenAI APIs (2)` `Qdrant (2)` `RAG (2)` `RAG-Architecture (2)` `Spark (2)` `Spring Boot (2)` `Terraform (2)` `Weaviate (2)` `3D object detection (1)` `3D scene understanding (1)` `Access controls (1)` `Agentic (1)` `Agentic AI Frameworks (1)` `AI Quality & Operations (1)` `Ansible (1)` `Anthropic Claude (1)` `Apache Airflow (1)` `Apache Spark (1)` `AutoGen (1)` `AWS Lambda (1)` `AWS SageMaker (1)` `AWS Step Functions (1)` `Azure Data Factory (1)` `Azure DevOps (1)` `Azure Document Intelligence (1)` `Azure Functions (1)` `Azure ML (1)` `BEV perception (1)` `Chatbots (1)` `Chroma (1)` `ChromaDB (1)` `CI/CD pipelines (1)` `ClickHouse (1)` `Cloud & AI Platforms (1)` `Cloud AI (1)` `Cloud Platforms (1)` `Cloud Platforms (Azure/AWS/GCP) (1)` `Cloud Services (e.g., AWS, Google Cloud) (1)` `Computer Vision (1)` `CrewAI (1)` `CUDA (1)` `Data Analytics Platforms (1)` `Data Extraction (1)` `Data Handling (1)` `Data Integration Platforms (1)` `Data Modeling (1)` `Data Warehousing (1)` `DAX (1)` `DevOps & AI Operations (1)` `DMS (1)` `edge devices (1)` `Embedding-Based Retrieval (1)` `Engineering and Production Systems (1)` `ERP (1)` `ETL (1)` `Experimentation (1)` `Feature Engineering (1)` `Fine-Tuning or Adapting Models Using Techniques Such as LoRA/PEFT or Similar Approaches (1)` `foundation models for multimodal learning (1)` `foundation models for vision (1)` `Gen AI (1)` `Generative AI (Gemini, AI Studio) (1)` `Generative AI Applications (1)` `Generative AI model integration (1)` `Generative AI Solutions (1)` `Generative AI techniques (1)` `Git (1)` `GitHub (1)` `GitLab CI/CD (1)` `GitOps (1)` `Google Ads (1)` `Google Cloud (1)` `Google Gemini (1)` `GoogleSQL (1)` `GPT-based solutions (1)` `Hadoop (1)` `Huggingface TGI/TEI (1)` `Image processing methodologies (1)` `Java (1)` `JavaScript/TypeScript (1)` `JAX (1)` `Jenkins (1)` `KServe (1)` `Langfuse (1)` `LangSmith (1)` `Large Language Models Fine-Tuning (1)` `large-scale pretraining (1)` `LightGBM (1)` `LLMs (1)` `LoRA/QLoRA (1)` `M365 Copilot (1)` `Machine Learning (1)` `Meta Ads (1)` `Microsoft 365 (1)` `Microsoft Azure (1)` `Milvus (1)` `ML Foundations (1)` `ML Frameworks (PyTorch/TensorFlow) (1)` `ML Model Deployment Workflows (1)` `Model Context Protocol (1)` `Model Development (1)` `Model serving (1)` `Model Validation (1)` `MongoDB (1)` `multi-modal fusion (1)` `multi-object tracking (1)` `multi-sensor fusion (1)` `Natural Language Processing (NLP) (1)` `NLP (1)` `NLP/NLU (1)` `Node.js (1)` `NVIDIA Jetson (1)` `NVIDIA tools (1)` `NVIDIA Triton (1)` `Observability (1)` `occupancy networks (1)` `ONNX (1)` `OpenAI Agents SDK (1)` `OpenAI GPT (1)` `Oracle (1)` `Prompt Engineering and Building End-to-End LLM-Powered Applications (1)` `Pydantic AI (1)` `PySpark (1)` `Pytest (1)` `Qualcomm (1)` `RAG & Search (1)` `RAG (Retrieval Augmented Generation) (1)` `RAG Pipelines (1)` `Redis (1)` `Reinforcement Learning (1)` `REST APIs (1)` `Retrieval-Augmented Generation (RAG) (1)` `self-supervised learning (1)` `Semantic Search (1)` `semantic segmentation (1)` `sensor calibration (1)` `SFT (1)` `Statistics (1)` `TensorRT (1)` `transfer learning (1)` `transformer-based models (1)` `Transformers (1)` `Triton Inference Server (1)` `Vector Database Integrations (1)` `vLLM (1)` `WebSockets (1)` `Weights & Biases (1)` `Weights & Biases (W&B) (1)` `XGBoost (1)`
 <!-- STACK_END -->
 
-> **New Skills Discovered Today:** `AI Quality & Operations`, `Agentic AI Frameworks`, `Application Integration`, `Azure Document Intelligence`, `Azure Functions`, `Cloud & AI Platforms`, `Cloud AI`, `Data Handling`, `DevOps & AI Operations`, `ETL`, `GPT-based solutions`, `Gen AI`, `GitHub`, `Java`, `JavaScript/TypeScript`, `LLMs`, `M365 Copilot`, `ML Foundations`, `Matplotlib`, `Model Development`, `Multimodal AI`, `NLP/NLU`, `Node.js`, `RAG & Search`, `RAG (Retrieval Augmented Generation)`, `Seaborn`, `Statistics`, `transformer-based models`
+> **New Skills Discovered Today:** `Cloud Platforms`
 
 ---
 
 ## Daily Role Responsibilities & Portfolio Blueprints
 <!-- LOG_START -->
+### [Artificial Intelligence Engineer](https://www.linkedin.com/jobs/view/4500926080) — Life Medical Care
+- **Location:** Chandigarh, India | **Date:** 2026-12-13
+- **Required Stack:** `Python`, `SQL`
+- **Actual Responsibilities:**
+  - Build and train machine learning and neural network models.
+  - Implement pattern recognition and NLP solutions.
+  - Integrate systems into production-ready software.
+  - Monitor model performance and troubleshoot issues.
+  - Test and document updates.
+- **Mirror Project Blueprint:** Ingest raw medical data -> Process with NLP techniques -> Serve as a deployable clinical decision support system.
+- **Applicant Differentiator:** Add automated schema validation and ensure data integrity throughout the ingestion and processing pipeline.
+
+---
+
+### [AI Engineer](https://www.linkedin.com/jobs/view/4500902471) — Scoutit
+- **Location:** Hyderabad, Telangana, India | **Date:** 2026-12-13
+- **Required Stack:** `Python`, `SQL`, `Generative AI`, `LLM`, `agentic AI`, `RAG`, `AI Agents`, `Cloud Platforms`, `Application Integration`, `DevOps`, `Multimodal AI` — **New to Stack:** `Cloud Platforms`
+- **Actual Responsibilities:**
+  - Build and maintain AI-powered applications and services.
+  - Integrate AI with enterprise applications and data.
+  - Develop and test APIs and microservices.
+  - Support CI/CD and MLOps processes.
+  - Monitor and troubleshoot AI systems.
+  - Implement automated schema validation and query optimization.
+- **Mirror Project Blueprint:** Ingest raw data from various sources -> Process data with AI models -> Serve AI-driven insights and predictions via APIs and dashboards.
+- **Applicant Differentiator:** Add automated schema validation and automated query optimization to ensure data quality and efficiency in the AI-driven system.
+
+---
+
+### [AI Developer](https://www.linkedin.com/jobs/view/4493354617) — Synpulse
+- **Location:** Pune Division, Maharashtra, India | **Date:** 2026-12-13
+- **Required Stack:** `Python`, `SQL`
+- **Actual Responsibilities:**
+  - Build AI services from proof-of-concept to production.
+  - Develop agentic AI components using LangGraph/LangChain.
+  - Write clean, test-driven Python code for model serving and data pipelines.
+  - Integrate Java services via gRPC/REST and containerize them for deployment on Kubernetes.
+  - Set up and maintain GitLab CI/CD pipelines, including automated tests and security scans.
+  - Optimize data structures and algorithms for efficient retrieval and low latency.
+  - Collaborate with cross-functional teams to translate product requirements into technical specifications.
+  - Mentor junior engineers and contribute to internal knowledge-sharing activities.
+- **Mirror Project Blueprint:** Ingest raw data from various sources -> Process data with Python and SQL -> Serve the processed data via a REST API deployed on Kubernetes.
+- **Applicant Differentiator:** Add automated schema validation to ensure data consistency and integrity throughout the data ingestion and processing pipeline.
+
+---
+
+### [AI & ML Engineers](https://www.linkedin.com/jobs/view/4499588427) — RC GROUPS AI
+- **Location:** Bengaluru, Karnataka, India | **Date:** 2026-12-13
+- **Required Stack:** `Python`, `SQL`, `TensorFlow`, `PyTorch`, `AWS`
+- **Actual Responsibilities:**
+  - Build and deploy machine learning models for Conversational AI and AIOps solutions.
+  - Automate data preprocessing and model training pipelines.
+  - Analyze model performance and optimize algorithms for better accuracy and efficiency.
+- **Mirror Project Blueprint:** Ingest raw conversational data -> Clean and preprocess data -> Feature engineering -> Train and evaluate machine learning models -> Deploy models in a scalable and maintainable environment -> Monitor and optimize model performance over time.
+- **Applicant Differentiator:** Add automated schema validation and automated schema migration to ensure data consistency and integrity throughout the ingestion and preprocessing pipeline.
+
+---
+
+### [Consultant Data Science Credit Risk (m/w/d) in Köln](https://www.linkedin.com/jobs/view/4243062573) — Deloitte
+- **Location:** Cologne, North Rhine-Westphalia, Germany | **Date:** 2026-12-13
+- **Required Stack:** `Python`, `SQL`
+- **Actual Responsibilities:**
+  - Develop and implement credit risk modeling solutions, including rating models, portfolio models, and early warning systems.
+  - Validate and test credit risk models using statistical methods and machine learning techniques.
+  - Optimize and automate data processing pipelines for efficient model deployment and monitoring.
+- **Mirror Project Blueprint:** Ingest raw financial data -> Clean and preprocess data -> Apply machine learning algorithms -> Deploy and monitor models -> Evaluate model performance and make adjustments.
+- **Applicant Differentiator:** Add automated schema validation to ensure data consistency and quality throughout the data ingestion and preprocessing stages.
+
+---
+
+### [Consultant Business & AI Insights (m/w/d) in Hannover](https://www.linkedin.com/jobs/view/4440567213) — Deloitte
+- **Location:** Hannover, Lower Saxony, Germany | **Date:** 2026-12-13
+- **Required Stack:** `Python`, `SQL`, `Cloud Technologies`, `DevOps`, `MLOps`, `Docker`, `CI/CD`, `Frontend Technologies`, `GenAI-Frameworks`, `RAG-Architecture`
+- **Actual Responsibilities:**
+  - Develop and implement AI and data solutions for clients.
+  - Design and develop data pipelines and analytics applications.
+  - Analyze data, build models, and create user-friendly dashboards for clients.
+  - Provide strategic advice on AI and data strategies.
+  - Collaborate with cross-functional teams to deliver high-quality project results.
+- **Mirror Project Blueprint:** Ingest raw data from various sources -> Clean and preprocess data using Python and SQL -> Build machine learning models and deploy them using Docker and Kubernetes -> Create interactive dashboards using Tableau and Power BI -> Monitor data drift and validate schemas using CI/CD pipelines.
+- **Applicant Differentiator:** Add automated schema validation and data drift monitoring to ensure data quality and consistency throughout the project lifecycle.
+
+---
+
+### [Ingenieur (m/w/d) für KI & Prozessautomatisierung](https://www.linkedin.com/jobs/view/4501784193) — Mittelstand-Recruiter
+- **Location:** Essen, North Rhine-Westphalia, Germany | **Date:** 2026-12-13
+- **Required Stack:** `Python`, `SQL`
+- **Actual Responsibilities:**
+  - Build and automate data pipelines, develop and integrate machine learning models, analyze and optimize business processes.
+  - Develop and deploy custom KI-based applications, conduct code reviews and ensure code quality.
+  - Ingest and process data from various sources, build and maintain data models, deploy and monitor production systems.
+  - Continuously improve existing systems and workflows, develop new digital services, and provide technical support to customers.
+  - Conduct technical design and quality assurance, collaborate with cross-functional teams, and participate in customer meetings as needed.
+- **Mirror Project Blueprint:** Ingest raw data from multiple sources -> Process and clean data using Python and SQL -> Develop and deploy a machine learning model for predictive analytics -> Integrate the model into a production API for real-time data insights and automated decision-making.
+- **Applicant Differentiator:** Add automated schema validation and automated schema migrations to ensure data consistency and minimize downtime during schema changes.
+
+---
+
+### [Duales Studium Angewandte Künstliche Intelligenz (M.Sc.) - Einstieg in den Bereich Data Science](https://www.linkedin.com/jobs/view/4460331318) — HDI Group
+- **Location:** Hilden, North Rhine-Westphalia, Germany | **Date:** 2026-12-13
+- **Required Stack:** `Python`, `SQL`
+- **Actual Responsibilities:**
+  - Build and optimize data pipelines using Python and SQL.
+  - Automate data processing workflows with Python scripts and SQL queries.
+  - Analyze and interpret data insights using Python and SQL for decision-making support.
+- **Mirror Project Blueprint:** Ingest raw data from various sources -> Clean and preprocess data using SQL and Python -> Develop predictive models using Python -> Deploy models as APIs using Docker and expose them via a RESTful API -> Monitor model performance and data drift using CI/CD pipelines.
+- **Applicant Differentiator:** Add automated schema validation and automated query optimization to ensure data quality and efficiency in the data ingestion and preprocessing stages.
+
+---
+
 ### [Junior Data Scientist](https://www.linkedin.com/jobs/view/4500584363) — JobSPhere
 - **Location:** India | **Date:** 2026-12-12
 - **Required Stack:** `Python`, `SQL`, `NumPy`, `Pandas`, `Matplotlib`, `Seaborn`, `Scikit-learn`, `TensorFlow`, `PyTorch` — **New to Stack:** `Matplotlib`, `Seaborn`
@@ -460,122 +570,6 @@
   - Analyze the geometric reconstruction of operational restrictions described in NOTAMs and determine the validity of such reconstructions.
 - **Mirror Project Blueprint:** Ingest NOTAM data -> Process the data with NLP techniques to extract relevant information -> Use geometric mapping to reconstruct airspace restrictions -> Serve the results via a RESTful API
 - **Applicant Differentiator:** Add automated schema validation and data drift monitoring to ensure the accuracy and consistency of the data throughout the project.
-
----
-
-### [Junior Risk Quant (f/m/d)](https://www.linkedin.com/jobs/view/4498799234) — E.ON
-- **Location:** Munich, Bavaria, Germany | **Date:** 2026-12-11
-- **Required Stack:** `Python`, `SQL`, `Azure`, `Snowflake`
-- **Actual Responsibilities:**
-  - Build and maintain quantitative models for energy pricing and risk management.
-  - Automate the data ingestion and processing pipeline for model inputs.
-  - Analyze and interpret model outputs to inform strategic decision-making.
-  - Optimize and validate models to ensure accuracy and reliability.
-  - Collaborate with cross-functional teams to solve complex quantitative challenges.
-  - Develop and maintain robust software infrastructure for model operations and automation.
-- **Mirror Project Blueprint:** Ingest raw data from various sources -> Clean and preprocess data using SQL queries -> Apply stochastic and numerical models for price and risk analysis -> Generate and deploy actionable insights via Python scripts and Azure services.
-- **Applicant Differentiator:** Add automated schema validation to ensure data integrity and consistency across all data sources and models.
-
----
-
-### [Data Analyst Karten & Payment (m/w/d)](https://www.linkedin.com/jobs/view/4500133845) — Finanz Informatik
-- **Location:** Frankfurt, Hesse, Germany | **Date:** 2026-12-11
-- **Required Stack:** `Python`, `SQL`, `Google Analytics 4 (GA4)`, `Data Visualization Tools`, `Cloud Services (e.g., AWS, Google Cloud)` — **New to Stack:** `Google Analytics 4 (GA4)`, `Cloud Services (e.g., AWS, Google Cloud)`
-- **Actual Responsibilities:**
-  - Build and maintain Python scripts for data extraction and preprocessing from various Payment systems.
-  - Create and maintain SQL databases for storing and querying Payment data.
-  - Develop and maintain interactive dashboards and reports using tools like Tableau or PowerBI.
-  - Analyze Payment data using statistical methods and machine learning models.
-  - Support the implementation of automated schema validation and data drift monitoring.
-  - Collaborate with cross-functional teams to develop customer-centric Payment solutions based on data insights.
-- **Mirror Project Blueprint:** Ingest raw Payment data from various systems -> Clean and preprocess data using SQL and Python -> Develop interactive dashboards and reports using Tableau -> Implement automated schema validation and data drift monitoring -> Deploy and monitor the solution in production.
-- **Applicant Differentiator:** Add automated schema validation and data drift monitoring to ensure data quality and consistency in the Payment system.
-
----
-
-### [Data Analyst Karten & Payment (m/w/d)](https://www.linkedin.com/jobs/view/4500150048) — Finanz Informatik
-- **Location:** Münster, North Rhine-Westphalia, Germany | **Date:** 2026-12-11
-- **Required Stack:** `Python`, `SQL`, `Google Analytics 4 (GA4)`, `Data Visualization Tools`
-- **Actual Responsibilities:**
-  - Build and maintain Python scripts for data extraction and analysis.
-  - Create and update interactive dashboards and reports using tools like Tableau or PowerBI.
-  - Analyze customer behavior and payment trends using GA4 and other web analytics tools.
-  - Develop predictive models and provide actionable insights for payment solutions optimization.
-  - Identify new data sources and data-driven approaches for innovative payment solutions and AI applications.
-- **Mirror Project Blueprint:** Ingest raw payment data from various sources -> Process and clean the data using Python and SQL -> Develop predictive models and visualize results using Tableau -> Deploy the models as a web API for real-time analysis.
-- **Applicant Differentiator:** Add automated schema validation to ensure data consistency and quality throughout the ingestion and processing pipeline.
-
----
-
-### [Data Analyst (m/f/x)](https://www.linkedin.com/jobs/view/4500108128) — BoF Careers
-- **Location:** Weil am Rhein, Baden-Württemberg, Germany | **Date:** 2026-12-11
-- **Required Stack:** `Python`, `SQL`
-- **Actual Responsibilities:**
-  - Build and optimize SQL queries for data consolidation and reporting
-  - Develop and maintain Power BI dashboards to support business decision-making
-  - Validate data quality and consistency across various source systems
-- **Mirror Project Blueprint:** Ingest raw data from multiple sources -> Process data with Python and SQL -> Serve validated and optimized data through Power BI dashboards -> Provide insights and recommendations to stakeholders
-- **Applicant Differentiator:** Add automated schema validation to ensure data integrity throughout the data ingestion and processing pipeline
-
----
-
-### [Sales Analyst](https://www.linkedin.com/jobs/view/4501342011) — Classic Parfums
-- **Location:** Frankfurt am Main, Hesse, Germany | **Date:** 2026-12-11
-- **Required Stack:** `Python`, `SQL`
-- **Actual Responsibilities:**
-  - Build and maintain Sales Data Management systems.
-  - Automate data processing and reporting workflows.
-  - Analyze sales and performance data to identify trends and opportunities.
-- **Mirror Project Blueprint:** Ingest raw sales data from various sources -> Process and clean the data using SQL and Python -> Create automated dashboards and reports for decision-making.
-- **Applicant Differentiator:** Add automated schema validation and data drift monitoring to ensure data quality and consistency across the entire data pipeline.
-
----
-
-### [Soda Stream: DTC & eCommerce Analyst DACH (m/w/d)](https://www.linkedin.com/jobs/view/4482541683) — PepsiCo
-- **Location:** Frankfurt am Main, Hesse, Germany | **Date:** 2026-12-11
-- **Required Stack:** `Python`, `SQL`, `Tableau`, `Google Cloud Platform`
-- **Actual Responsibilities:**
-  - Build and maintain DTC and eCommerce dashboards and KPI frameworks.
-  - Analyze customer acquisition, LTV, retention, and profitability to identify growth opportunities.
-  - Support forecasting and business reviews through data modeling and scenario planning.
-  - Monitor and proactively identify business risks and growth opportunities by analyzing customer, channel, and campaign performance.
-  - Ensure high data quality and consistent reporting standards across systems and data sources.
-  - Measure and evaluate the effectiveness of growth initiatives, CRM programs, promotional activities, and customer activations.
-  - Deliver clear, data-driven recommendations to support strategic planning and day-to-day operational decision-making.
-  - Collaborate with key stakeholders to translate business needs into meaningful analyses and measurable business impact.
-- **Mirror Project Blueprint:** Ingest raw data from various DACH region DTC and eCommerce sources -> Clean and preprocess the data -> Apply statistical models and machine learning algorithms to derive insights -> Generate visualizations and reports using Tableau -> Deploy the entire pipeline as a cloud-based service using Google Cloud Platform.
-- **Applicant Differentiator:** Add automated schema validation and automated schema updates to ensure data quality and consistency across all data sources and systems.
-
----
-
-### [Marketing Data Analyst](https://www.linkedin.com/jobs/view/4498779585) — Layla AI Travel Agency
-- **Location:** Berlin, Germany | **Date:** 2026-12-11
-- **Required Stack:** `Python`, `SQL`, `ClickHouse`, `Google Ads`, `Meta Ads`, `Google Analytics 4 (GA4)`, `Data Drift Monitoring` — **New to Stack:** `ClickHouse`, `Google Ads`, `Meta Ads`
-- **Actual Responsibilities:**
-  - Build SQL joins and data pipelines to integrate marketing data from various sources.
-  - Automate the process of building attribution models from ad spend to booked call.
-  - Analyze and present data in dashboards for daily team use.
-  - Reconcile and validate data from different platforms to ensure accuracy.
-  - Design and execute A/B tests to optimize marketing strategies.
-  - Automate repetitive reporting tasks to save time and increase efficiency.
-  - Share daily and weekly updates on key performance indicators (KPIs) and actionable insights with the team.
-- **Mirror Project Blueprint:** Ingest data from Meta Ads, Google Ads, and CRM systems -> Process the data through ClickHouse for efficient querying -> Serve a deployable deliverable such as a cost-per-booked-call view by channel, which is used daily by the team.
-- **Applicant Differentiator:** Add automated schema validation to ensure data quality and consistency across different marketing platforms.
-
----
-
-### [Software Engineer - Supply Data Solutions (all genders)](https://www.linkedin.com/jobs/view/4500142096) — ABOUT YOU
-- **Location:** Hamburg, Hamburg, Germany | **Date:** 2026-12-11
-- **Required Stack:** `Python`, `SQL`
-- **Actual Responsibilities:**
-  - Build practical algorithmic and optimization solutions for business challenges
-  - Translate forecasting and mathematical optimization models into clean, efficient Python code that runs reliably in production
-  - Develop and maintain serverless orchestration workflows and data pipelines using AWS to ensure reliable data delivery
-  - Handle Infrastructure-as-Code deployments and CI/CD pipelines via GitLab and CloudFormation
-  - Proactively monitor system health, troubleshoot issues, and optimize runtime performance and cloud costs
-  - Collaborate with Data Scientists and Analytics Engineers to turn business requirements into solid code, while supporting peers and junior colleagues with best practice
-- **Mirror Project Blueprint:** Ingest raw data from various sources -> Process the data with SQL and Python -> Serve the processed data via a RESTful API
-- **Applicant Differentiator:** Add automated schema validation and automated query optimization to ensure data quality and efficiency.
 
 ---
 
