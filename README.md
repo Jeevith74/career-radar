@@ -1,17 +1,53 @@
 # Career Intelligence & Portfolio Radar
-*Last updated: 2026-12-15 23:44 UTC | Unique Skills Tracked: 244*
+*Last updated: 2026-12-16 14:41 UTC | Unique Skills Tracked: 246*
 
 ## Master Skill Stack (Ranked by Market Demand)
 <!-- STACK_START -->
-`Python (154)` `SQL (154)` `Docker (32)` `CI/CD (27)` `AWS (26)` `Azure (24)` `PyTorch (21)` `TensorFlow (20)` `Kubernetes (16)` `Scikit-learn (13)` `Data Drift Monitoring (10)` `FastAPI (9)` `GCP (8)` `LangChain (8)` `Databricks (7)` `Generative AI (7)` `Hugging Face (7)` `MLflow (6)` `NumPy (6)` `Pandas (6)` `Power BI (6)` `Automated Schema Validation (5)` `Jupyter Notebook (5)` `Large Language Models (LLMs) (5)` `Matplotlib (5)` `MLOps (5)` `Seaborn (5)` `agentic AI (4)` `Generative AI Models (4)` `Google Colab (4)` `Kubeflow (4)` `Kusto (4)` `Large Language Models (4)` `LLM (4)` `Pinecone (4)` `prompt engineering (4)` `Tableau (4)` `Terraform (4)` `AI Agents (3)` `Azure OpenAI (3)` `C++ (3)` `Cloud AI Services (3)` `Cloud Services (3)` `Data Visualization Tools (3)` `DAX (3)` `DevOps (3)` `FAISS (3)` `Flask (3)` `Git (3)` `GitHub Actions (3)` `Google Analytics 4 (GA4) (3)` `OpenAI APIs (3)` `pgvector (3)` `R (3)` `Snowflake (3)` `Application Integration (2)` `AWS SageMaker (2)` `Chatbot Development (2)` `Chroma (2)` `Cloud Technologies (2)` `Containers (2)` `Deep Learning (2)` `Deep Learning frameworks (2)` `DeepSpeed (2)` `Flyte (2)` `Frontend Technologies (2)` `GenAI-Frameworks (2)` `GitHub (2)` `Google Cloud Platform (2)` `Image Processing (2)` `LangGraph (2)` `Multimodal AI (2)` `Neural Network architectures (2)` `Neural Networks (2)` `OpenAI (2)` `Qdrant (2)` `RAG (2)` `RAG-Architecture (2)` `REST APIs (2)` `Spark (2)` `Spring Boot (2)` `Weaviate (2)` `XGBoost (2)` `3D object detection (1)` `3D scene understanding (1)` `Access controls (1)` `Agentic (1)` `Agentic AI Frameworks (1)` `AI Coding Assistants (e.g. Claude Code, GitHub Copilot, Cursor) (1)` `AI Quality & Operations (1)` `Alteryx (1)` `Ansible (1)` `Anthropic Claude (1)` `Apache Airflow (1)` `Apache Spark (1)` `AutoGen (1)` `AWS Lambda (1)` `AWS Step Functions (1)` `Azure Data Factory (1)` `Azure DevOps (1)` `Azure Document Intelligence (1)` `Azure Functions (1)` `Azure Machine Learning (1)` `Azure ML (1)` `BEV perception (1)` `C# (1)` `Chatbots (1)` `ChromaDB (1)` `CI/CD pipelines (1)` `CI/CD/CT (1)` `ClickHouse (1)` `Cloud & AI Platforms (1)` `Cloud AI (1)` `Cloud AI Platforms (Azure AI, Google Vertex AI, AWS SageMaker) (1)` `Cloud Batch (1)` `Cloud Platforms (1)` `Cloud Platforms (Azure/AWS/GCP) (1)` `Cloud Services (e.g., AWS, Google Cloud) (1)` `Computer Vision (1)` `CrewAI (1)` `CUDA (1)` `Data Analytics Platforms (1)` `Data Extraction (1)` `Data Handling (1)` `Data Integration Platforms (1)` `Data Modeling (1)` `Data Warehousing (1)` `Databricks AI/BI (1)` `Delta Lake (1)` `DevOps & AI Operations (1)` `DMS (1)` `edge devices (1)` `Embedding-Based Retrieval (1)` `Engineering and Production Systems (1)` `ERP (1)` `ETL (1)` `Experiment tracking (1)` `Experimentation (1)` `Feature Engineering (1)` `Feature stores (1)` `Fine-Tuning or Adapting Models Using Techniques Such as LoRA/PEFT or Similar Approaches (1)` `foundation models for multimodal learning (1)` `foundation models for vision (1)` `GCP Data Architecture (1)` `Gen AI (1)` `Generative AI (Gemini, AI Studio) (1)` `Generative AI Applications (1)` `Generative AI model integration (1)` `Generative AI Solutions (1)` `Generative AI techniques (1)` `GitHub Actions CI/CD (1)` `GitLab CI/CD (1)` `GitOps (1)` `Google Ads (1)` `Google Cloud (1)` `Google Gemini (1)` `GoogleSQL (1)` `GPT-based solutions (1)` `GPU training (1)` `Hadoop (1)` `Huggingface TGI/TEI (1)` `Image processing methodologies (1)` `Java (1)` `JavaScript/TypeScript (1)` `JAX (1)` `Jenkins (1)` `Jupyter (1)` `KServe (1)` `Langfuse (1)` `LangSmith (1)` `Large Language Models Fine-Tuning (1)` `large-scale pretraining (1)` `LightGBM (1)` `LlamaIndex (1)` `LLMs (1)` `LoRA/QLoRA (1)` `M365 Copilot (1)` `Machine Learning (1)` `Meta Ads (1)` `Microsoft 365 (1)` `Microsoft Azure (1)` `Milvus (1)` `ML Foundations (1)` `ML Frameworks (PyTorch/TensorFlow) (1)` `ML Model Deployment Workflows (1)` `MLE (1)` `Model Context Protocol (1)` `Model Development (1)` `Model serving (1)` `Model Validation (1)` `MongoDB (1)` `Monitoring (1)` `multi-modal fusion (1)` `multi-object tracking (1)` `multi-sensor fusion (1)` `Natural Language Processing (NLP) (1)` `NLP (1)` `NLP/NLU (1)` `Node.js (1)` `NVIDIA Jetson (1)` `NVIDIA tools (1)` `NVIDIA Triton (1)` `Observability (1)` `occupancy networks (1)` `ONNX (1)` `OOPs (1)` `OpenAI Agents SDK (1)` `OpenAI GPT (1)` `OpenShift (1)` `Oracle (1)` `Power Query (1)` `Prompt Engineering and Building End-to-End LLM-Powered Applications (1)` `Pydantic AI (1)` `PySpark (1)` `Pytest (1)` `Qualcomm (1)` `RAG & Search (1)` `RAG (Retrieval Augmented Generation) (1)` `RAG Architecture (1)` `RAG Pipelines (1)` `Redis (1)` `Reinforcement Learning (1)` `Retrieval-Augmented Generation (RAG) (1)` `Rust (1)` `self-supervised learning (1)` `Semantic Search (1)` `semantic segmentation (1)` `sensor calibration (1)` `SFT (1)` `Statistics (1)` `TensorRT (1)` `transfer learning (1)` `transformer-based models (1)` `Transformers (1)` `Triton Inference Server (1)` `Unity Catalog (1)` `Vector Database Integrations (1)` `Vertex AI Model Registry (1)` `Vertex AI Pipelines (1)` `vLLM (1)` `VS Code (1)` `WebSockets (1)` `Weights & Biases (1)` `Weights & Biases (W&B) (1)`
+`Python (157)` `SQL (157)` `Docker (33)` `CI/CD (28)` `AWS (27)` `Azure (24)` `PyTorch (22)` `TensorFlow (21)` `Kubernetes (16)` `Scikit-learn (13)` `Data Drift Monitoring (10)` `FastAPI (9)` `GCP (8)` `Generative AI (8)` `LangChain (8)` `Databricks (7)` `Hugging Face (7)` `MLflow (6)` `NumPy (6)` `Pandas (6)` `Power BI (6)` `Automated Schema Validation (5)` `Jupyter Notebook (5)` `Large Language Models (LLMs) (5)` `LLM (5)` `Matplotlib (5)` `MLOps (5)` `Seaborn (5)` `agentic AI (4)` `Generative AI Models (4)` `Google Colab (4)` `Kubeflow (4)` `Kusto (4)` `Large Language Models (4)` `Pinecone (4)` `prompt engineering (4)` `Tableau (4)` `Terraform (4)` `AI Agents (3)` `Azure OpenAI (3)` `C++ (3)` `Cloud AI Services (3)` `Cloud Services (3)` `Data Visualization Tools (3)` `DAX (3)` `DevOps (3)` `FAISS (3)` `Flask (3)` `Git (3)` `GitHub Actions (3)` `Google Analytics 4 (GA4) (3)` `OpenAI APIs (3)` `pgvector (3)` `R (3)` `Snowflake (3)` `Application Integration (2)` `AWS SageMaker (2)` `Chatbot Development (2)` `Chroma (2)` `Cloud Technologies (2)` `Containers (2)` `Deep Learning (2)` `Deep Learning frameworks (2)` `DeepSpeed (2)` `Flyte (2)` `Frontend Technologies (2)` `GenAI-Frameworks (2)` `GitHub (2)` `Google Cloud Platform (2)` `Image Processing (2)` `LangGraph (2)` `Multimodal AI (2)` `Neural Network architectures (2)` `Neural Networks (2)` `OpenAI (2)` `Qdrant (2)` `RAG (2)` `RAG-Architecture (2)` `REST APIs (2)` `Spark (2)` `Spring Boot (2)` `Weaviate (2)` `XGBoost (2)` `3D object detection (1)` `3D scene understanding (1)` `Access controls (1)` `Agentic (1)` `Agentic AI Frameworks (1)` `AI Coding Assistants (e.g. Claude Code, GitHub Copilot, Cursor) (1)` `AI Quality & Operations (1)` `Alteryx (1)` `Ansible (1)` `Anthropic Claude (1)` `Apache Airflow (1)` `Apache Spark (1)` `AutoGen (1)` `AWS ECS (1)` `AWS Lambda (1)` `AWS Step Functions (1)` `Azure Data Factory (1)` `Azure DevOps (1)` `Azure Document Intelligence (1)` `Azure Functions (1)` `Azure Machine Learning (1)` `Azure ML (1)` `BEV perception (1)` `C# (1)` `Chatbots (1)` `ChromaDB (1)` `CI/CD pipelines (1)` `CI/CD/CT (1)` `ClickHouse (1)` `Cloud & AI Platforms (1)` `Cloud AI (1)` `Cloud AI Platforms (Azure AI, Google Vertex AI, AWS SageMaker) (1)` `Cloud Batch (1)` `Cloud Platforms (1)` `Cloud Platforms (Azure/AWS/GCP) (1)` `Cloud Services (e.g., AWS, Google Cloud) (1)` `Computer Vision (1)` `CrewAI (1)` `CUDA (1)` `Data Analytics Platforms (1)` `Data Extraction (1)` `Data Handling (1)` `Data Integration Platforms (1)` `Data Modeling (1)` `Data Warehousing (1)` `Databricks AI/BI (1)` `Delta Lake (1)` `DevOps & AI Operations (1)` `DMS (1)` `edge devices (1)` `Embedding-Based Retrieval (1)` `Engineering and Production Systems (1)` `ERP (1)` `ETL (1)` `Experiment tracking (1)` `Experimentation (1)` `Feature Engineering (1)` `Feature stores (1)` `Fine-Tuning or Adapting Models Using Techniques Such as LoRA/PEFT or Similar Approaches (1)` `foundation models for multimodal learning (1)` `foundation models for vision (1)` `GCP Data Architecture (1)` `Gen AI (1)` `Generative AI (Gemini, AI Studio) (1)` `Generative AI Applications (1)` `Generative AI model integration (1)` `Generative AI Solutions (1)` `Generative AI techniques (1)` `GitHub Actions CI/CD (1)` `GitLab CI/CD (1)` `GitOps (1)` `Google Ads (1)` `Google Cloud (1)` `Google Gemini (1)` `GoogleSQL (1)` `GPT-based solutions (1)` `GPU training (1)` `Graph RAG (1)` `Hadoop (1)` `Huggingface TGI/TEI (1)` `Image processing methodologies (1)` `Java (1)` `JavaScript/TypeScript (1)` `JAX (1)` `Jenkins (1)` `Jupyter (1)` `KServe (1)` `Langfuse (1)` `LangSmith (1)` `Large Language Models Fine-Tuning (1)` `large-scale pretraining (1)` `LightGBM (1)` `LlamaIndex (1)` `LLMs (1)` `LoRA/QLoRA (1)` `M365 Copilot (1)` `Machine Learning (1)` `Meta Ads (1)` `Microsoft 365 (1)` `Microsoft Azure (1)` `Milvus (1)` `ML Foundations (1)` `ML Frameworks (PyTorch/TensorFlow) (1)` `ML Model Deployment Workflows (1)` `MLE (1)` `Model Context Protocol (1)` `Model Development (1)` `Model serving (1)` `Model Validation (1)` `MongoDB (1)` `Monitoring (1)` `multi-modal fusion (1)` `multi-object tracking (1)` `multi-sensor fusion (1)` `Natural Language Processing (NLP) (1)` `NLP (1)` `NLP/NLU (1)` `Node.js (1)` `NVIDIA Jetson (1)` `NVIDIA tools (1)` `NVIDIA Triton (1)` `Observability (1)` `occupancy networks (1)` `ONNX (1)` `OOPs (1)` `OpenAI Agents SDK (1)` `OpenAI GPT (1)` `OpenShift (1)` `Oracle (1)` `Power Query (1)` `Prompt Engineering and Building End-to-End LLM-Powered Applications (1)` `Pydantic AI (1)` `PySpark (1)` `Pytest (1)` `Qualcomm (1)` `RAG & Search (1)` `RAG (Retrieval Augmented Generation) (1)` `RAG Architecture (1)` `RAG Pipelines (1)` `Redis (1)` `Reinforcement Learning (1)` `Retrieval-Augmented Generation (RAG) (1)` `Rust (1)` `self-supervised learning (1)` `Semantic Search (1)` `semantic segmentation (1)` `sensor calibration (1)` `SFT (1)` `Statistics (1)` `TensorRT (1)` `transfer learning (1)` `transformer-based models (1)` `Transformers (1)` `Triton Inference Server (1)` `Unity Catalog (1)` `Vector Database Integrations (1)` `Vertex AI Model Registry (1)` `Vertex AI Pipelines (1)` `vLLM (1)` `VS Code (1)` `WebSockets (1)` `Weights & Biases (1)` `Weights & Biases (W&B) (1)`
 <!-- STACK_END -->
 
-> **New Skills Discovered Today:** `AI Coding Assistants (e.g. Claude Code, GitHub Copilot, Cursor)`, `Alteryx`, `Azure Machine Learning`, `CI/CD/CT`, `Cloud AI Platforms (Azure AI, Google Vertex AI, AWS SageMaker)`, `Databricks AI/BI`, `Delta Lake`, `GCP Data Architecture`, `MLE`, `OOPs`, `OpenShift`, `Power Query`, `RAG Architecture`, `Unity Catalog`
+> **New Skills Discovered Today:** `AWS ECS`, `Graph RAG`
 
 ---
 
 ## Daily Role Responsibilities & Portfolio Blueprints
 <!-- LOG_START -->
+### [ML Engineer II](https://www.linkedin.com/jobs/view/4484671137) — UST
+- **Location:** Trivandrum, Kerala, India | **Date:** 2026-12-16
+- **Required Stack:** `Python`, `SQL`, `AWS`, `Docker`
+- **Actual Responsibilities:**
+  - Develop and optimize AI applications for healthcare using LLMs and Multi-Agent systems.
+  - Automate testing and deployment processes for increased efficiency.
+  - Analyze application performance and suggest improvements to ensure scalability and reliability.
+- **Mirror Project Blueprint:** Ingest raw medical data -> Process with NLP techniques and agent instructions -> Deploy optimized API for real-time healthcare analytics.
+- **Applicant Differentiator:** Add automated schema validation and query optimization to ensure data integrity and improve API performance.
+
+---
+
+### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4501871551) — Apple
+- **Location:** Hyderabad, Telangana, India | **Date:** 2026-12-16
+- **Required Stack:** `Python`, `SQL`, `TensorFlow`, `PyTorch`, `Generative AI`, `LLM`, `Graph RAG`, `CI/CD` — **New to Stack:** `Graph RAG`
+- **Actual Responsibilities:**
+  - Develop and deploy AI/ML models for customer experience optimization.
+  - Design and integrate conversational AI systems for virtual assistants.
+  - Analyze data to identify AI/ML opportunities and develop actionable strategies.
+- **Mirror Project Blueprint:** Ingest raw customer data -> Process and clean data -> Train and deploy AI models -> Monitor and optimize models -> Deploy AI-powered customer experience solutions.
+- **Applicant Differentiator:** Add automated schema validation and data drift monitoring to ensure data quality and model accuracy.
+
+---
+
+### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4502787493) — Optum India
+- **Location:** Hyderabad, Telangana, India | **Date:** 2026-12-16
+- **Required Stack:** `Python`, `SQL`, `AWS ECS` — **New to Stack:** `AWS ECS`
+- **Actual Responsibilities:**
+  - Develop AI solutions using LLMs, RAG, and Agentic AI frameworks
+  - Build and enhance chatbots and conversational AI platforms
+  - Design and optimize prompts through Prompt Engineering
+- **Mirror Project Blueprint:** Ingest raw data -> Process with LLMs and RAG -> Serve conversational AI platform via AWS ECS
+- **Applicant Differentiator:** Add automated schema validation and query optimization to ensure data quality and efficiency.
+
+---
+
 ### [Junior Data Scientist](https://www.linkedin.com/jobs/view/4501807372) — JobSPhere
 - **Location:** India | **Date:** 2026-12-15
 - **Required Stack:** `Python`, `SQL`, `NumPy`, `Pandas`, `Matplotlib`, `Seaborn`, `Scikit-learn`, `TensorFlow`, `PyTorch`
@@ -539,52 +575,6 @@
   - Analyze and improve AI performance
 - **Mirror Project Blueprint:** Ingest raw data -> Preprocess and clean data -> Train and evaluate models -> Deploy and monitor models -> Evaluate and optimize model performance
 - **Applicant Differentiator:** Add automated schema validation and automated query optimization to ensure data quality and efficiency.
-
----
-
-### [Generative AI Engineer](https://www.linkedin.com/jobs/view/4500957311) — HiredBuddy
-- **Location:** Germany | **Date:** 2026-12-14
-- **Required Stack:** `Python`, `SQL`, `FastAPI`, `LangChain`, `LlamaIndex`, `OpenAI APIs`, `Hugging Face`, `TensorFlow`, `PyTorch`, `Pinecone`, `Chroma`, `FAISS` — **New to Stack:** `LlamaIndex`
-- **Actual Responsibilities:**
-  - Design and develop generative AI models and applications.
-  - Integrate AI APIs and generative AI models into existing software applications.
-  - Develop backend services and automate workflows.
-  - Test AI-generated outputs and evaluate model performance.
-  - Optimize prompts and manage API integrations.
-  - Implement techniques to improve reliability, efficiency, and user experience.
-  - Contribute to code reviews, technical discussions, and documentation.
-  - Identify and address issues related to AI-generated outputs and model performance.
-- **Mirror Project Blueprint:** Ingest raw data from Hiredbuddy's database -> Process the data with a generative AI model -> Serve the processed data via a REST API for external applications.
-- **Applicant Differentiator:** Add automated schema validation and data drift monitoring to ensure data integrity and model accuracy.
-
----
-
-### [Artificial Intelligence Engineer](https://www.linkedin.com/jobs/view/4500926080) — Life Medical Care
-- **Location:** Chandigarh, India | **Date:** 2026-12-13
-- **Required Stack:** `Python`, `SQL`
-- **Actual Responsibilities:**
-  - Build and train machine learning and neural network models.
-  - Implement pattern recognition and NLP solutions.
-  - Integrate systems into production-ready software.
-  - Monitor model performance and troubleshoot issues.
-  - Test and document updates.
-- **Mirror Project Blueprint:** Ingest raw medical data -> Process with NLP techniques -> Serve as a deployable clinical decision support system.
-- **Applicant Differentiator:** Add automated schema validation and ensure data integrity throughout the ingestion and processing pipeline.
-
----
-
-### [AI Engineer](https://www.linkedin.com/jobs/view/4500902471) — Scoutit
-- **Location:** Hyderabad, Telangana, India | **Date:** 2026-12-13
-- **Required Stack:** `Python`, `SQL`, `Generative AI`, `LLM`, `agentic AI`, `RAG`, `AI Agents`, `Cloud Platforms`, `Application Integration`, `DevOps`, `Multimodal AI` — **New to Stack:** `Cloud Platforms`
-- **Actual Responsibilities:**
-  - Build and maintain AI-powered applications and services.
-  - Integrate AI with enterprise applications and data.
-  - Develop and test APIs and microservices.
-  - Support CI/CD and MLOps processes.
-  - Monitor and troubleshoot AI systems.
-  - Implement automated schema validation and query optimization.
-- **Mirror Project Blueprint:** Ingest raw data from various sources -> Process data with AI models -> Serve AI-driven insights and predictions via APIs and dashboards.
-- **Applicant Differentiator:** Add automated schema validation and automated query optimization to ensure data quality and efficiency in the AI-driven system.
 
 ---
 
